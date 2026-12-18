@@ -1,0 +1,29 @@
+# Northstar — public portfolio snapshot
+
+This GitHub upload package shares the **User-facing web interface** for Northstar, built with React, TypeScript, and Vite. It demonstrates market dashboards and simulated account workflows.
+
+## Source bundle
+
+Download [`Northstar-user-interface-source.zip`](Northstar-user-interface-source.zip) to browse the application source, static assets, dependency lockfile, and third-party notices.
+
+## Scope and demo data
+
+This is a frontend code sample. The production backend, Admin application, customer records, identity uploads, credentials, backups, deployment scripts, and operational runbooks are excluded. Production domains and support contacts have been replaced with placeholders. Legal and company copy has been replaced with demo text.
+
+The optional mining demo is shown as a placeholder; its generated runtime bundles are excluded pending a credential review. The included UI does not execute blockchain transactions, real-money trades, custody, or payments. Accounts, balances, prices, and trade examples are illustrative. The frontend expects API endpoints that are not part of this snapshot, so account features are not a standalone service.
+
+## Local preview
+
+Use Node.js 24 and pnpm 11. From the extracted `user-app` directory:
+
+```sh
+pnpm install --frozen-lockfile
+pnpm dev
+```
+
+Some pages may show unavailable data because this portfolio snapshot intentionally excludes the backend.
+
+## Licensing
+
+No license is granted for the project source. Third-party asset notices are included alongside the relevant assets.
+
